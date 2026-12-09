@@ -39,6 +39,15 @@ pandoc --version
 
 ## Perintah Build
 
+### 0. Verifikasi Live DOI & Audit Silang Sitasi (Wajib setiap tambah referensi)
+```bash
+python3 ~/.agents/skills/penelitian-iticm/scripts/verify_bib.py \
+  --bib latex/references.bib \
+  --tex latex/sections \
+  --min-year 2022
+```
+*(Menembak Crossref API + fallback OpenAlex untuk memastikan nol DOI fiktif/kosong, judul & tahun cocok, serta sitasi `.tex` ↔ `.bib` sinkron 1:1 tanpa duplikasi per bab.)*
+
 ### 1. Compile `.tex` → `.pdf` (Tectonic)
 ```bash
 mkdir -p dist

@@ -20,7 +20,7 @@ penelitian-iticm (Orchestrator Tahap 0–13)
 │   ├── humanizer-indonesia (WAJIB) → Naturalisasi prosa akademik, eliminasi AI tells, nol em-dash, irama kalimat
 │   ├── naskah-id (WAJIB)        → Penjaga kaidah EYD V, KBBI & peristilahan akademik Indonesia
 │   ├── diagram-design           → Diagram alur metodologi / arsitektur penelitian (Tahap 06-07)
-│   └── Zotero / DOI verifier    → Verifikasi sumber primer 5 tahun terakhir (Tahap 10)
+│   └── scripts/verify_bib.py    → Verifikasi DOI live (Crossref/OpenAlex), judul/tahun & silang sitasi (Tahap 04–10, 13)
 │
 ├── [Tahap 12] Alih Bahasa (Academic English Translation)
 │   └── English Translator       → Menerjemahkan naskah Indonesia yang sudah tervalidasi humanizer & naskah-id
