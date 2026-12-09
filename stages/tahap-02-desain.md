@@ -27,10 +27,10 @@
 > Mohon Anda menyimpan seluruh informasi tersebut dan menggunakannya secara konsisten dan kontekstual dalam setiap proses penulisan bagian artikel ilmiah berikutnya. Apabila terdapat informasi yang belum tersedia atau belum saya isi, Anda cukup menandainya dan menanyakannya kembali kepada saya sebelum melanjutkan proses generate. Pastikan Anda tidak melakukan asumsi atau improvisasi atas data yang belum saya berikan.
 
 ## Gate
-Semua `[...]` terisi ATAU ditandai missing eksplisit. RQ kabur → uji FINER (Feasible, Interesting, Novel, Ethical, Relevant) dulu sebelum lanjut.
+Semua `[...]` terisi ATAU ditandai `[NEED: ...]`/`[CHECK: ...]` eksplisit (acu `../references/evidence-contract.md`). RQ kabur → uji FINER (Feasible, Interesting, Novel, Ethical, Relevant) dulu sebelum lanjut. Catat **core map** singkat: kondisi ideal/harapan (Should) vs kondisi nyata/bukti (Is) → celah/masalah & kontribusi yang dituju; catat provenance sumber aturan/data.
 
 ## Tanya ke user
 Minta 13 field satu per satu (jangan sekaligus bila user belum siap); minta lampiran data primer bila lapangan.
 
 ## Jebakan
-"Data kosong saya karang dulu" → tandai missing + tanya ulang; no asumsi/improvisasi.
+"Data kosong saya karang dulu" → tandai `[NEED]/[CHECK]` + tanya ulang; no asumsi/improvisasi, no promosi P/U jadi E.
